@@ -1,0 +1,16 @@
+﻿@model List<string> // Assume the controller passes a list of role names
+
+<div class="container">
+    <h2>Roles</h2>
+    <ul class="role-list">
+        @foreach (var role in Model)
+        {
+            <li>@role</li>
+        }
+    </ul>
+
+    <div class="links">
+        <a asp-area="" asp-controller="Role" asp-action="AddRole">Add New Role</a> |
+        <a asp-area="" asp-controller="Role" asp-action="AssignRoleToUser">Assign User to Role</a>
+    </div>
+</div>
